@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d1a" />
+  <title>Inheritance — Build together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark">i</span><span>Inheritance<span class="brand-dot">.</span></span></a>
+      <div class="profile"><div class="avatar avatar-main">A</div><div><strong>Alex Morgan</strong><small>Family plan</small></div><button class="icon-button" aria-label="Profile options">⌄</button></div>
+      <div class="nav-label">YOUR MONEY</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-item" data-page="goals"><span class="nav-icon">◎</span>Goals <span class="nav-badge">3</span></button>
+        <button class="nav-item" data-page="accounts"><span class="nav-icon">▣</span>Accounts</button>
+        <button class="nav-item" data-page="community"><span class="nav-icon">♧</span>My circle</button>
+        <button class="nav-item" data-page="learn"><span class="nav-icon">▤</span>Learn</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✦</div><strong>Growing together</strong><p>Small steps today build a lasting future.</p><button class="text-link" data-page="learn">Explore learning <span>↗</span></button></div><button class="nav-item"><span class="nav-icon">⚙</span>Settings</button></div>
+    </aside>
+    <main class="main-content" id="home">
+      <header class="topbar"><div class="mobile-brand brand"><span class="brand-mark">i</span><span>Inheritance<span class="brand-dot">.</span></span></div><div class="breadcrumb">Your family finances <span>/</span> <b id="crumb">Overview</b></div><div class="top-actions"><button class="icon-button notification" aria-label="Notifications">♧<i></i></button><div class="avatar avatar-main small">A</div></div></header>
+      <section class="page-heading"><div><div class="eyebrow">TUESDAY, JANUARY 13, 2026</div><h1 id="greeting">Good morning, Alex Morgan <span>✦</span></h1><p>Here’s what’s happening with your family’s future.</p></div><button class="primary-btn" id="add-money">＋ Add money</button></section>
+      <div class="dashboard-grid">
+        <section class="balance-card panel"><div class="card-top"><div><span class="muted-light">TOTAL FAMILY SAVINGS</span><button class="dots" aria-label="More options">···</button></div><div class="balance-row"><h2 id="total-balance">$72,762.55</h2><span class="trend">↗ 8.4%</span></div><div class="balance-note">Across your connected accounts</div></div><div class="chart-wrap"><div class="chart-tooltip"><small>JAN 13, 2026</small><strong>$72,762.55</strong></div><svg class="chart" viewBox="0 0 650 170" preserveAspectRatio="none" aria-label="Savings growth chart"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fb6eb4" stop-opacity=".28"/><stop offset="1" stop-color="#fb6eb4" stop-opacity="0"/></linearGradient></defs><path class="chart-area" d="M0 133 C35 124 38 98 74 111 S119 141 151 113 194 117 222 93 258 130 291 100 324 91 355 84 400 116 431 72 470 82 500 58 536 94 562 60 603 57 650 28 L650 170 L0 170Z"/><path class="chart-line" d="M0 133 C35 124 38 98 74 111 S119 141 151 113 194 117 222 93 258 130 291 100 324 91 355 84 400 116 431 72 470 82 500 58 536 94 562 60 603 57 650 28"/><circle cx="562" cy="60" r="5" class="chart-point"/></svg><div class="months"><span>JUL</span><span>AUG</span><span>SEP</span><span>OCT</span><span>NOV</span><span>DEC</span><span>JAN</span></div></div></section>
+        <section class="goals-panel panel"><div class="section-head"><div><span class="eyebrow">KEEP IT MOVING</span><h2>Your goals</h2></div><button class="link-btn" data-page="goals">View all <span>↗</span></button></div><div class="goal-total"><div><strong>$7,324.35</strong><span>of $12,000 saved</span></div><div class="progress-ring"><span>61%</span></div></div><div class="progress-track"><span style="width:61%"></span></div><div class="goal-row"><div class="goal-symbol pink">✦</div><div class="goal-info"><strong>College fund</strong><small>Due in 4 years</small></div><div class="goal-amount"><strong>$4,820</strong><small>of $8,000</small></div></div><div class="goal-row"><div class="goal-symbol blue">⌂</div><div class="goal-info"><strong>Family home</strong><small>Due in 2 years</small></div><div class="goal-amount"><strong>$1,740</strong><small>of $3,000</small></div></div><div class="goal-row"><div class="goal-symbol orange">✈</div><div class="goal-info"><strong>Summer together</strong><small>Due in 8 months</small></div><div class="goal-amount"><strong>$764</strong><small>of $1,000</small></div></div></section>
+        <section class="accounts-panel panel"><div class="section-head"><div><span class="eyebrow">ALL IN ONE PLACE</span><h2>My accounts</h2></div><button class="link-btn" data-page="accounts">See accounts <span>↗</span></button></div><div class="account-list"><div class="account-row"><div class="bank-logo">N</div><div class="account-name"><strong>Alex’s Checking</strong><small>•••• 2592 · Checking</small></div><strong class="account-balance">$18,420.55</strong><span class="account-arrow">›</span></div><div class="account-row"><div class="bank-logo savings">✧</div><div class="account-name"><strong>Family Savings</strong><small>•••• 8841 · Savings</small></div><strong class="account-balance">$42,342.00</strong><span class="account-arrow">›</span></div><div class="account-row"><div class="bank-logo invest">↗</div><div class="account-name"><strong>Growth portfolio</strong><small>•••• 6508 · Investment</small></div><strong class="account-balance">$12,000.00</strong><span class="account-arrow">›</span></div></div></section>
+        <section class="circle-panel panel"><div class="section-head"><div><span class="eyebrow">BETTER, TOGETHER</span><h2>My circle</h2></div><button class="link-btn" data-page="community">Open circle <span>↗</span></button></div><div class="circle-feature"><div class="circle-top"><div class="avatars"><div class="avatar av1">J</div><div class="avatar av2">D</div><div class="avatar av3">K</div><div class="avatar av-more">+2</div></div><span class="circle-status"><i></i> 5 members</span></div><h3>Thomas’s Graduation</h3><p>Celebrating the next big chapter, together.</p><div class="circle-progress"><div><span>Raised so far</span><strong>$2,430 <small>of $5,000</small></strong></div><div class="mini-progress"><span></span></div><button class="contribute-btn" id="contribute">Contribute</button></div></div></section>
+      </div>
+      <section class="activity-section"><div class="section-head"><div><span class="eyebrow">RECENTLY</span><h2>Activity</h2></div><button class="link-btn" id="all-activity">All activity <span>↗</span></button></div><div class="activity-table"><div class="activity-row"><div class="activity-icon deposit">↓</div><div class="activity-description"><strong>Monthly contribution</strong><small>From Alex’s Checking · Today, 9:41 AM</small></div><span class="activity-tag">College fund</span><strong class="positive">+$250.00</strong></div><div class="activity-row"><div class="activity-icon transfer">↔</div><div class="activity-description"><strong>Family savings transfer</strong><small>From Alex’s Checking · Yesterday</small></div><span class="activity-tag">Family Savings</span><strong>−$500.00</strong></div><div class="activity-row"><div class="activity-icon gift">✦</div><div class="activity-description"><strong>Devon contributed</strong><small>Thomas’s Graduation · Jan 11, 2026</small></div><span class="activity-tag">My circle</span><strong class="positive">+$100.00</strong></div></div></section>
+      <footer>Made for the future you’re building <span>✦</span><span class="footer-right">Secure by design · Member FDIC</span></footer>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="mobile-nav-item active" data-page="overview"><span>◫</span>Home</button>
+    <button class="mobile-nav-item" data-page="goals"><span>◎</span>Goals</button>
+    <button class="mobile-nav-item" data-page="community"><span>♧</span>Circle</button>
+    <button class="mobile-nav-item" data-page="accounts"><span>▣</span>Accounts</button>
+  </nav>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="money-dialog"><form method="dialog" class="modal"><button class="modal-close" aria-label="Close">×</button><div class="modal-icon">＋</div><span class="eyebrow">BUILD YOUR FUTURE</span><h2>Add to your savings</h2><p>Choose an amount to put toward your family’s goals.</p><label for="amount">Amount</label><div class="amount-input"><span>$</span><input id="amount" type="number" min="1" value="100" /></div><label for="goal-select">Add to</label><select id="goal-select"><option>College fund</option><option>Family home</option><option>Summer together</option><option>Family Savings</option></select><button class="primary-btn modal-submit" id="save-money">Continue</button><small class="modal-note">Demo only · No money will move</small></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
